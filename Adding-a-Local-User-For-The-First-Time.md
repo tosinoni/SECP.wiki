@@ -1,5 +1,9 @@
+## To Wipe and Recreate Database Tables
+1. Go to SECP.yml and add this line after hibernate.dialect: hibernate.hbm2ddl.auto: create
+2. Rerun SECP server
+
+
 ## Steps
-0. Ensure all tables are up to date
 1. Go to the AdminResource.java class
 2. Remove **RolesAllowed** annotation
 3. Scroll down to the **register** endpoint
